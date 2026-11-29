@@ -1,4 +1,5 @@
 node_modules
 dist
+.astro
 package-lock.json
 pnpm-lock.yaml

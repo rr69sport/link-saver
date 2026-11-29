@@ -42,7 +42,7 @@
   }
 
   button {
-    padding: .375rem .75rem;
+    padding: 0.375rem 0.75rem;
 
     transition:
       background-color var(--transition-fast),
@@ -50,7 +50,7 @@
       color var(--transition-fast);
 
     font-family: inherit;
-    font-size: .8125rem;
+    font-size: 0.8125rem;
     font-weight: 500;
     color: var(--text-secondary);
     background-color: var(--bg-surface);

@@ -3,7 +3,12 @@
 </script>
 
 <div>
-  <input type="search" placeholder="Buscar por título o enlace..." aria-label="Buscar enlaces" bind:value={linksStore.query} />
+  <input
+    type="search"
+    placeholder="Buscar por título o enlace..."
+    aria-label="Buscar enlaces"
+    bind:value={linksStore.query}
+  />
   <select aria-label="Filtrar por tag" bind:value={linksStore.tag}>
     <option value="">Todos los tags</option>
     {#each linksStore.tags as tag (tag)}
@@ -25,13 +30,13 @@
 
   input,
   select {
-    padding: .5625rem .75rem;
+    padding: 0.5625rem 0.75rem;
     outline: none;
 
     transition: border-color var(--transition-fast);
 
     font-family: inherit;
-    font-size: .875rem;
+    font-size: 0.875rem;
     color: var(--text-primary);
     background-color: var(--bg-surface);
 

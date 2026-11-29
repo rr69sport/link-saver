@@ -45,7 +45,14 @@
       bind:value={editedText}
       isInitialFocus
     />
-    <LinkFormField id="edit-link" name="link" type="url" label="Enlace" placeholder="https://..." bind:value={editedLink} />
+    <LinkFormField
+      id="edit-link"
+      name="link"
+      type="url"
+      label="Enlace"
+      placeholder="https://..."
+      bind:value={editedLink}
+    />
     <p class="error" class:visible={isErrorVisible} role="alert">Ingresa un título y un enlace válido</p>
     <div class="actions">
       <Button onclick={linksStore.closeEdit}>Cancelar</Button>
@@ -67,7 +74,7 @@
     margin: 0;
     padding: var(--space-2) var(--space-3);
 
-    font-size: .8125rem;
+    font-size: 0.8125rem;
     font-weight: 500;
     color: var(--danger);
     background-color: var(--danger-soft);

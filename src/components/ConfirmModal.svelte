@@ -40,7 +40,7 @@
   p {
     margin-block: 0;
 
-    font-size: .9375rem;
+    font-size: 0.9375rem;
     line-height: 1.5;
     color: var(--text-secondary);
   }

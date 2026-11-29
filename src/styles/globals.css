@@ -30,9 +30,9 @@
   --font-sans: system-ui, -apple-system, sans-serif;
   --container-width: 640px;
 
-  --space-1: .25rem;
-  --space-2: .5rem;
-  --space-3: .75rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
   --space-4: 1rem;
   --space-5: 1.5rem;
   --space-6: 2rem;
@@ -128,7 +128,7 @@ body {
     color var(--transition-fast);
 
   font-family: var(--font-sans);
-  font-size: .9375rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--text-primary);
   background-color: var(--bg-page);

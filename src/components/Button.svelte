@@ -22,7 +22,7 @@
     justify-content: center;
     gap: var(--space-2);
 
-    padding: .5625rem 1rem;
+    padding: 0.5625rem 1rem;
 
     transition:
       background-color var(--transition-fast),
@@ -30,7 +30,7 @@
       color var(--transition-fast);
 
     font-family: inherit;
-    font-size: .875rem;
+    font-size: 0.875rem;
     font-weight: 600;
     line-height: 1.2;
     color: var(--text-primary);
@@ -51,7 +51,7 @@
     }
 
     &:disabled {
-      opacity: .45;
+      opacity: 0.45;
       cursor: not-allowed;
     }
   }
@@ -104,14 +104,14 @@
   }
 
   .small {
-    padding: .4375rem .75rem;
+    padding: 0.4375rem 0.75rem;
 
-    font-size: .8125rem;
+    font-size: 0.8125rem;
   }
 
   .tiny {
-    padding: .375rem .6875rem;
+    padding: 0.375rem 0.6875rem;
 
-    font-size: .8125rem;
+    font-size: 0.8125rem;
   }
 </style>

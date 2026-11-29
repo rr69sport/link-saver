@@ -94,7 +94,7 @@
     margin-left: auto;
     padding: var(--space-3) var(--space-4);
 
-    font-size: .875rem;
+    font-size: 0.875rem;
     font-weight: 500;
     text-align: center;
     color: var(--danger);

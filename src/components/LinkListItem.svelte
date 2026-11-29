@@ -107,9 +107,9 @@
   .tag {
     flex-shrink: 0;
 
-    padding: .125rem .4375rem;
+    padding: 0.125rem 0.4375rem;
 
-    font-size: .75rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--accent);
     background-color: var(--accent-soft);
@@ -120,7 +120,7 @@
   .url {
     overflow: hidden;
 
-    font-size: .75rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
     white-space: nowrap;
     text-overflow: ellipsis;

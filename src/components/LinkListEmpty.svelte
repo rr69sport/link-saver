@@ -14,7 +14,7 @@
 
     padding: var(--space-5) var(--space-4);
 
-    font-size: .875rem;
+    font-size: 0.875rem;
     text-align: center;
     color: var(--text-muted);
   }

@@ -34,7 +34,6 @@
 </script>
 
 <!-- Escape is handled natively by the dialog -->
-<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
 <dialog
   bind:this={dialogElement}
   class:small={size === 'small'}

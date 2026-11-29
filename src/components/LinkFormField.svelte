@@ -57,14 +57,14 @@
     flex-direction: column;
     gap: var(--space-2);
 
-    font-size: .8125rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: var(--text-secondary);
   }
 
   input {
     width: 100%;
-    padding: .625rem .75rem;
+    padding: 0.625rem 0.75rem;
     outline: none;
 
     transition:
@@ -72,7 +72,7 @@
       background-color var(--transition-fast);
 
     font-family: inherit;
-    font-size: .9375rem;
+    font-size: 0.9375rem;
     color: var(--text-primary);
     background-color: var(--bg-subtle);
 
@@ -93,7 +93,7 @@
     }
 
     &:disabled {
-      opacity: .6;
+      opacity: 0.6;
       cursor: not-allowed;
     }
   }
