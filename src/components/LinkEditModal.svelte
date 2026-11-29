@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Button from '@/components/Button.svelte'
   import LinkFormField from '@/components/LinkFormField.svelte'
   import Modal from '@/components/Modal.svelte'
   import { linksStore } from '@/stores/links.svelte'
@@ -47,8 +48,8 @@
     <LinkFormField id="edit-link" name="link" type="url" label="Enlace" placeholder="https://..." bind:value={editedLink} />
     <p class="error" class:visible={isErrorVisible} role="alert">Ingresa un título y un enlace válido</p>
     <div class="actions">
-      <button type="button" class="button button--secondary" onclick={linksStore.closeEdit}>Cancelar</button>
-      <button type="submit" class="button button--primary">Guardar</button>
+      <Button onclick={linksStore.closeEdit}>Cancelar</Button>
+      <Button type="submit" variant="primary">Guardar</Button>
     </div>
   </form>
 </Modal>

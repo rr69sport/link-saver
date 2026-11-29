@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
 
+  import Button from '@/components/Button.svelte'
   import LinkFormField from '@/components/LinkFormField.svelte'
   import { linksStore } from '@/stores/links.svelte'
   import { validateUrl } from '@/utils/validate-url'
@@ -53,7 +54,9 @@
     bind:value={link}
     isDisabled={isErrorVisible}
   />
-  <button type="submit" class="button button--primary">Guardar</button>
+  <div class="actions">
+    <Button type="submit" variant="primary">Guardar</Button>
+  </div>
 </form>
 
 <p class="error" class:visible={isErrorVisible} role="alert">Ingresa un título y un enlace válido</p>
@@ -77,8 +80,9 @@
     box-shadow: var(--shadow-sm);
   }
 
-  button {
-    align-self: flex-end;
+  .actions {
+    display: flex;
+    justify-content: flex-end;
   }
 
   .error {

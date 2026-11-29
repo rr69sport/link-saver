@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
 
+  import Button from '@/components/Button.svelte'
   import ConfirmModal from '@/components/ConfirmModal.svelte'
   import LinkEditModal from '@/components/LinkEditModal.svelte'
   import LinkFilters from '@/components/LinkFilters.svelte'
@@ -18,14 +19,14 @@
 <section aria-labelledby="saved-links-heading">
   <header>
     <h2 id="saved-links-heading">Enlaces guardados</h2>
-    <button
-      type="button"
-      class="button button--danger-subtle"
+    <Button
+      variant="danger-subtle"
+      size="small"
       disabled={linksStore.items.length === 0}
       onclick={() => linksStore.requestDelete({ type: 'all' })}
     >
       Borrar todo
-    </button>
+    </Button>
   </header>
   <div class="toolbar">
     <LinkFilters />
@@ -62,12 +63,6 @@
     font-size: 1.0625rem;
     font-weight: 600;
     color: var(--text-primary);
-  }
-
-  header .button {
-    padding: .4375rem .75rem;
-
-    font-size: .8125rem;
   }
 
   .toolbar {

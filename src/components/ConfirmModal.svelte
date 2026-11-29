@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Button from '@/components/Button.svelte'
   import Modal from '@/components/Modal.svelte'
   import { linksStore } from '@/stores/links.svelte'
 
@@ -30,12 +31,8 @@
   </p>
 
   <div class="actions">
-    <button type="button" class="button button--primary" data-autofocus onclick={linksStore.cancelDelete}>
-      Cancelar
-    </button>
-    <button type="button" class="button button--secondary button--danger-hover" onclick={linksStore.confirmDelete}>
-      Continuar
-    </button>
+    <Button variant="primary" data-autofocus onclick={linksStore.cancelDelete}>Cancelar</Button>
+    <Button variant="danger-hover" onclick={linksStore.confirmDelete}>Continuar</Button>
   </div>
 </Modal>
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Button from '@/components/Button.svelte'
   import { linksStore } from '@/stores/links.svelte'
   import { getCanonicalTag } from '@/utils/canonical-tag'
   import type { LinkItemType } from '@/types'
@@ -22,14 +23,14 @@
     </div>
   </div>
   <div class="actions">
-    <button type="button" class="button button--secondary" onclick={() => linksStore.openEdit(item.id)}>Editar</button>
-    <button
-      type="button"
-      class="button button--danger-subtle"
+    <Button size="tiny" onclick={() => linksStore.openEdit(item.id)}>Editar</Button>
+    <Button
+      variant="danger-subtle"
+      size="tiny"
       onclick={() => linksStore.requestDelete({ type: 'single', id: item.id, text: item.text })}
     >
       Borrar
-    </button>
+    </Button>
   </div>
 </li>
 
@@ -131,12 +132,6 @@
     align-items: center;
     justify-content: flex-end;
     gap: var(--space-2);
-
-    & .button {
-      padding: .375rem .6875rem;
-
-      font-size: .8125rem;
-    }
   }
 
   @media (width > 520px) {

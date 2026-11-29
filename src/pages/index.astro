@@ -7,6 +7,6 @@ import Header from '@/sections/Header.astro'
 
 <Layout title="Link Saver">
   <Header />
-  <LinkSaverApp client:load />
+  <LinkSaverApp client:only="svelte" />
   <Footer />
 </Layout>
