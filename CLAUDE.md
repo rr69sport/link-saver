@@ -1,6 +1,12 @@
 # Link Saver: migración a Astro + Svelte
 
-Rama de trabajo: `with-astro-svelte` (parte de `main`; `main` y `vanilla` conservan la versión original).
+## Ramas
+
+- `with-astro-svelte`: rama de trabajo. Todo el desarrollo y las comprobaciones se hacen aquí; no se borra.
+- `main`: rama publicada (versión Astro + Svelte). Un push a `main` ejecuta `.github/workflows/deploy.yml` y actualiza GitHub Pages.
+- `vanilla` (y el tag `vanilla-v1`): versión original sin framework, congelada. No se modifica ni se despliega.
+
+Flujo de publicación: trabajar en `with-astro-svelte` → pasar la sección Verificación → `git switch main` → `git merge --ff-only with-astro-svelte` → `git push origin main` → comprobar que Actions termina bien y que `https://rr69sport.github.io/link-saver/` responde.
 
 ## Contexto
 
@@ -80,14 +86,14 @@ Un commit por paso.
 3. **Layout y estilos globales**: `Layout.astro`, script inline anti-parpadeo del tema (`is:inline`), `globals.css`, `Header.astro`, `Footer.astro`.
 4. **Estado y componentes Svelte** (de hoja a raíz): `links.svelte.ts` (`$state` para items, query, tag, orden, vista, editingId, pendingDelete; `$derived` para tags y lista visible; acciones add/update/remove/clear) y componentes en orden `ThemeSwitcher` → `Modal` → `ConfirmModal` → `LinkEditModal` → `LinkList*` → `LinkFilters` → `LinkSortControls` → `LinkForm` → `LinkSaverApp`. Conservar ARIA, `aria-pressed`, `<dialog>` + `showModal()`, cierre por backdrop, foco inicial, error temporal de 2 s. Leer `localStorage` solo en cliente (`onMount`). Decidir `client:load` o `client:only="svelte"` al probar.
 5. **Ensamblado y limpieza**: `index.astro`; borrar `index.html`, `css/`, `js/`, `jsconfig.json` tras verificar paridad; ESLint flat config (`typescript-eslint`, `eslint-plugin-astro`, `eslint-plugin-svelte`) y Prettier con plugins; actualizar `README.md`.
-6. **Despliegue**: `.github/workflows/deploy.yml` con `withastro/action` + `actions/deploy-pages`; verificar que `base` resuelve bien bajo `/link-saver/`.
+6. **Despliegue**: `.github/workflows/deploy.yml` con `withastro/action` + `actions/deploy-pages`, disparado por push a `main`; verificar que `base` resuelve bien bajo `/link-saver/`. El entorno `github-pages` del repo admite `main` y `with-astro-svelte`.
 
-El PR hacia `main` solo se abre si se solicita.
+El merge a `main` y el push solo se hacen cuando se solicita. El PR hacia `main` solo se abre si se solicita.
 
 ## Verificación
 
 - `pnpm check`, `pnpm lint`, `pnpm test` y `pnpm build` sin errores; `pnpm preview` bajo `/link-saver/`.
-- Paridad manual contra `main`: añadir, validar (URL no http/https, título vacío, error 2 s), editar, borrar uno, borrar todo con confirmación, búsqueda, filtro por tag, orden fecha/alfabético (ciclo none → asc → desc), vista lista/cuadrícula, tema Sistema/Claro/Oscuro sin parpadeo, cierre de modales por backdrop/Escape, estado vacío con y sin filtro.
+- Paridad manual contra la versión original (rama `vanilla` o tag `vanilla-v1`): añadir, validar (URL no http/https, título vacío, error 2 s), editar, borrar uno, borrar todo con confirmación, búsqueda, filtro por tag, orden fecha/alfabético (ciclo none → asc → desc), vista lista/cuadrícula, tema Sistema/Claro/Oscuro sin parpadeo, cierre de modales por backdrop/Escape, estado vacío con y sin filtro.
 - **Compatibilidad de datos**: cargar la versión nueva con `localStorage` poblado por la vanilla (incluidos enlaces sin `createdAt`) y comprobar que se conservan lista, preferencias y orden.
 - Revisión visual en claro/oscuro y ancho móvil; accesibilidad básica (teclado, foco en modales).
 
