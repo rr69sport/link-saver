@@ -24,13 +24,3 @@ export interface SortPreferenceType {
 }
 
 export type DeletePayloadType = { type: 'all' } | { type: 'single'; id: string; text: string }
-
-export interface ViewStateType {
-  query: string
-  tag: string
-  dateOrder: DateOrderType
-  alphaOrder: AlphaOrderType
-  view: ViewType
-  editingId: string | null
-  pendingDelete: DeletePayloadType | null
-}

@@ -1,10 +1,12 @@
 ---
+import LinkSaverApp from '@/components/LinkSaverApp.svelte'
 import Layout from '@/layouts/Layout.astro'
-import Header from '@/sections/Header.astro'
 import Footer from '@/sections/Footer.astro'
+import Header from '@/sections/Header.astro'
 ---
 
 <Layout title="Link Saver">
   <Header />
+  <LinkSaverApp client:load />
   <Footer />
 </Layout>
