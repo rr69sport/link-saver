@@ -93,7 +93,6 @@ El merge a `main` y el push solo se hacen cuando se solicita. El PR hacia `main`
 ## Verificación
 
 - `pnpm check`, `pnpm lint`, `pnpm test` y `pnpm build` sin errores; `pnpm preview` bajo `/link-saver/`.
-- Paridad manual contra la versión original (rama `vanilla` o tag `vanilla-v1`): añadir, validar (URL no http/https, título vacío, error 2 s), editar, borrar uno, borrar todo con confirmación, búsqueda, filtro por tag, orden fecha/alfabético (ciclo none → asc → desc), vista lista/cuadrícula, tema Sistema/Claro/Oscuro sin parpadeo, cierre de modales por backdrop/Escape, estado vacío con y sin filtro.
 - **Compatibilidad de datos**: cargar la versión nueva con `localStorage` poblado por la vanilla (incluidos enlaces sin `createdAt`) y comprobar que se conservan lista, preferencias y orden.
 - Revisión visual en claro/oscuro y ancho móvil; accesibilidad básica (teclado, foco en modales).
 
