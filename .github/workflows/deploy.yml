@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [with-astro-svelte]
+    branches: [main]
   # Allow running it manually from the Actions tab
   workflow_dispatch:
 
