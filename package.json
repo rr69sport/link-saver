@@ -1,18 +1,39 @@
 {
   "name": "link-saver",
+  "type": "module",
   "version": "1.0.0",
   "description": "Minimalist application for saving, organizing, and finding links. Everything is stored in the browser, no server or account required.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest run"
+  },
   "devDependencies": {
+    "@astrojs/check": "0.9.12",
     "@eslint/js": "10.0.1",
     "eslint": "10.16.0",
+    "eslint-plugin-astro": "3.2.3",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-jsx-a11y-x": "0.2.0",
+    "eslint-plugin-svelte": "3.24.1",
     "globals": "17.14.0",
-    "prettier": "3.10.1"
+    "prettier": "3.10.1",
+    "prettier-plugin-astro": "1.1.2",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte-check": "4.7.8",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "9.1.6",
+    "astro": "7.4.13",
+    "nanoid": "6.0.2",
+    "svelte": "5.59.2"
   }
 }
