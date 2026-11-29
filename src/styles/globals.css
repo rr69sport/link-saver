@@ -1,0 +1,135 @@
+:root {
+  color-scheme: light;
+
+  --bg-page: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f3f5;
+  --bg-hover: #e9ecef;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+
+  --border-color: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  --accent: #15803d;
+  --accent-hover: #166534;
+  --accent-contrast: #ffffff;
+  --accent-soft: #15803d1a;
+
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --danger-contrast: #ffffff;
+  --danger-soft: #dc26261a;
+
+  --shadow-sm: 0 1px 2px #0000000a;
+  --shadow-modal: 0 16px 40px #00000024;
+  --backdrop: #11182773;
+
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --container-width: 640px;
+
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --transition-fast: 0.15s ease;
+}
+
+/* System theme follows the OS */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --bg-page: #0b0d12;
+    --bg-surface: #12161f;
+    --bg-subtle: #1a202c;
+    --bg-hover: #232b3a;
+
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+    --text-muted: #6b7280;
+
+    --border-color: #232936;
+    --border-strong: #374151;
+
+    --accent: #22c55e;
+    --accent-hover: #4ade80;
+    --accent-contrast: #052e16;
+    --accent-soft: #22c55e1f;
+
+    --danger: #ef4444;
+    --danger-hover: #f87171;
+    --danger-contrast: #ffffff;
+    --danger-soft: #ef444424;
+
+    --shadow-sm: 0 1px 2px #00000040;
+    --shadow-modal: 0 20px 48px #0000008c;
+    --backdrop: #000000a6;
+  }
+}
+
+/* Dark theme chosen by the user */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-page: #0b0d12;
+  --bg-surface: #12161f;
+  --bg-subtle: #1a202c;
+  --bg-hover: #232b3a;
+
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --border-color: #232936;
+  --border-strong: #374151;
+
+  --accent: #22c55e;
+  --accent-hover: #4ade80;
+  --accent-contrast: #052e16;
+  --accent-soft: #22c55e1f;
+
+  --danger: #ef4444;
+  --danger-hover: #f87171;
+  --danger-contrast: #ffffff;
+  --danger-soft: #ef444424;
+
+  --shadow-sm: 0 1px 2px #00000040;
+  --shadow-modal: 0 20px 48px #0000008c;
+  --backdrop: #000000a6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+
+  min-height: 100vh;
+  margin: 0;
+  padding: var(--space-5) var(--space-4);
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+
+  font-family: var(--font-sans);
+  font-size: .9375rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+}

@@ -1,0 +1,32 @@
+---
+import { THEME_STORAGE_KEY } from '@/constants/storage-keys'
+import '@/styles/globals.css'
+
+interface Props {
+  title: string
+}
+
+const { title } = Astro.props
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <script is:inline define:vars={{ themeStorageKey: THEME_STORAGE_KEY }}>
+      // Apply the saved theme before paint
+      try {
+        const theme = localStorage.getItem(themeStorageKey)
+        document.documentElement.dataset.theme =
+          theme === 'light' || theme === 'dark' || theme === 'system' ? theme : 'system'
+      } catch {
+        document.documentElement.dataset.theme = 'system'
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

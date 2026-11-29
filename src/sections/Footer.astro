@@ -1,0 +1,42 @@
+<footer>
+  <p>Creado por <span class="author">rr69sport</span></p>
+  <p>
+    <a href="https://github.com/rr69sport/link-saver" target="_blank" rel="noreferrer">Repositorio</a>
+  </p>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+
+    width: 100%;
+    max-width: var(--container-width);
+    margin-top: auto; /* Push to bottom */
+    margin-right: auto; /* Center */
+    margin-bottom: 0;
+    margin-left: auto;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border-color);
+
+    font-size: .8125rem;
+    color: var(--text-muted);
+  }
+
+  p {
+    margin-block: 0;
+  }
+
+  .author,
+  a {
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
